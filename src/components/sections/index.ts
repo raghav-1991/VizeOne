@@ -1,0 +1,13 @@
+export { Navigation } from "./Navigation";
+export { Hero } from "./Hero";
+export { ProblemStatement } from "./ProblemStatement";
+export { Features } from "./Features";
+export { AIKnowledge } from "./AIKnowledge";
+export { ARVR } from "./ARVR";
+export { VideoIntelligence } from "./VideoIntelligence";
+export { QRSupport } from "./QRSupport";
+export { Enterprise } from "./Enterprise";
+export { Analytics } from "./Analytics";
+export { Pricing } from "./Pricing";
+export { CTA } from "./CTA";
+export { Footer } from "./Footer";
